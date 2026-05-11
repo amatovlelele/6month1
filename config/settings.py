@@ -20,8 +20,9 @@ INSTALLED_APPS = [
     "rest_framework_simplejwt",
     "rest_framework_simplejwt.token_blacklist",
 
-    "users",
-    "products",
+    "apps.users",
+    "apps.products",
+    "apps.orders",
 ]
 
 MIDDLEWARE = [
